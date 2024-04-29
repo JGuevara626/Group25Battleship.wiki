@@ -1,1 +1,3 @@
-Link to matchmaking issue
+When players progress from the title screen to the matchmaking screen, they will be prompted to either join a room from the list, or begin hosting their own room for others to join. Whichever they choose, they will then be shown the pre-game lobby where they wait for 2 players to be ready in order for the host to start the match. This room system is done through our matchmaking server framework- PhotonNetworking.
+
+* [Matchmaking Screen Information](https://github.com/JGuevara626/Group25Battleship/issues/2)
