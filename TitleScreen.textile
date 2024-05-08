@@ -1,0 +1,15 @@
+Create a main screen when players enter the game, by integrating compelling design and dynamic elements, the title screen not only draws attention but also provides a seamless transition into the gameplay or application functionality. This title screen features vibrant colors and sleek design elements that set the tone for the user experience. Furthermore, creating and adding a start button and script for the button to interact perfectly for a transition into the lobby. By following these guides, you can create a dynamic and visually appealing title screen similar to "HotShots". 
+      # Background:
+      bq. - Color Scheme: Choose a gradient or a simple color palette that aligns with your game's theme.
+      bq. - Illustration: Consider landscape or abstract elements that do not overpower the screen.
+      # Logo:
+      bq. - Placement: Center or top-center of the screen for high visibility.
+      bq. - Style: Ensure the logo is clear and prominent with colors that contrast well with the background.
+      # Animation:
+      bq. - Entry Animation: Create a smooth animation for the logo and any other elements entering the screen.
+      bq. - Ambient Animation: Add subtle animations like particle effects or light flares to keep the screen dynamic.
+      # Buttons:
+      bq. - Start: Create and design a button using GIMP 
+      bq. - Position: Place your button at the center of your screen and under the textbox
+      bq. - Script: Attract script into it using Unity to handle their functionality
+
